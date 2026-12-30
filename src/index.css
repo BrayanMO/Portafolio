@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --color-canvas: 245 248 251;       /* #F5F8FB */
+    --color-canvas: 245 248 251;       /* #F5F8FB  */
     --color-surface: 235 241 246;      /* #EBF1F6 */
     --color-card: 255 255 255;         /* #FFFFFF */
     --color-pastel: 226 236 245;       /* #E2ECF5 */
