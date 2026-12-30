@@ -92,7 +92,7 @@ export function Hero() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 right-[-8%] w-[520px] h-[520px] rounded-full bg-pastel-strong/45 blur-3xl"
+        className="pointer-events-none absolute -top-28 right-[-8%] w-[520px] h-[520px] rounded-full bg-pastel-strong/45 dark:opacity-15 blur-3xl"
       />
       <div
         aria-hidden="true"
@@ -109,12 +109,8 @@ export function Hero() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-ink-muted bg-card/80 backdrop-blur-sm border border-line px-4 py-2 rounded-full mb-7"
             >
-              <span className="inline-flex items-center gap-2 text-accent font-medium">
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-60" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-accent" />
-                </span>
-                En activo
+              <span className="text-ink font-medium">
+                Ingeniero de Sistemas
               </span>
               <span className="text-line">/</span>
               <span>{personal.cip}</span>

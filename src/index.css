@@ -22,21 +22,21 @@
   }
 
   .dark {
-    --color-canvas: 15 23 36;          /* #0F1724 */
-    --color-surface: 20 30 46;         /* #141E2E */
-    --color-card: 25 38 58;            /* #19263A */
-    --color-pastel: 22 35 53;          /* #162335 */
-    --color-pastel-soft: 29 44 66;     /* #1D2C42 */
-    --color-pastel-strong: 48 73 107;  /* #30496B */
-    --color-pastel-slate: 30 41 59;    /* #1E293B */
-    --color-ink: 241 245 249;          /* #F1F5F9 */
-    --color-ink-secondary: 186 200 218;/* #BAC8DA */
-    --color-ink-muted: 134 152 175;    /* #8698AF */
-    --color-line: 40 57 82;            /* #283952 */
-    --color-accent: 147 186 226;       /* #93BAE2 */
-    --color-accent-hover: 173 204 236; /* #ADCCEC */
-    --color-accent-fg: 15 23 36;       /* #0F1724 */
-    --spotlight-rgba: rgba(147, 186, 226, 0.14);
+    --color-canvas: 18 19 22;          /* #121316 - matte obsidian graphite */
+    --color-surface: 24 26 30;         /* #181A1E - lifted charcoal */
+    --color-card: 30 32 37;            /* #1E2025 - matte stone card */
+    --color-pastel: 22 24 28;          /* #16181C - quiet footer charcoal */
+    --color-pastel-soft: 35 38 44;     /* #23262C - muted slate pill */
+    --color-pastel-strong: 46 50 59;   /* #2E323B - subtle graphite highlight */
+    --color-pastel-slate: 32 35 41;    /* #202329 */
+    --color-ink: 236 238 242;          /* #ECEEF2 - soft paper white */
+    --color-ink-secondary: 164 170 181;/* #A4AAB5 - neutral cool silver */
+    --color-ink-muted: 114 120 133;    /* #727885 - refined ash gray */
+    --color-line: 42 45 53;            /* #2A2D35 - crisp hairline */
+    --color-accent: 197 209 222;       /* #C5D1DE - understated silver-blue mist */
+    --color-accent-hover: 220 228 238; /* #DCE4EE */
+    --color-accent-fg: 18 19 22;       /* #121316 */
+    --spotlight-rgba: rgba(197, 209, 222, 0.06);
   }
 
   html {
@@ -58,7 +58,7 @@
 }
 
 .dark .bg-pastel-grid {
-  background-image: radial-gradient(rgba(147, 186, 226, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(236, 238, 242, 0.055) 1px, transparent 1px);
 }
 
 /* Subtle editorial underline hover */
