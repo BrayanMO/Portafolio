@@ -40,7 +40,7 @@ export function Contact() {
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <a
                   href={`mailto:${personal.email}`}
-                  className="inline-flex items-center gap-2.5 bg-accent text-white px-6 py-3 rounded-full text-xs uppercase tracking-[0.15em] hover:bg-accent-hover transition-colors shadow-sm shadow-accent/15"
+                  className="inline-flex items-center gap-2.5 bg-accent text-accent-fg font-medium px-6 py-3 rounded-full text-xs uppercase tracking-[0.15em] hover:bg-accent-hover transition-colors shadow-sm shadow-accent/15"
                 >
                   <Mail className="w-3.5 h-3.5" />
                   Escribir correo
@@ -48,7 +48,7 @@ export function Contact() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="inline-flex items-center gap-2 bg-white/80 border border-line text-ink px-5 py-3 rounded-full text-xs uppercase tracking-[0.15em] hover:border-accent/50 hover:bg-white transition-colors"
+                  className="inline-flex items-center gap-2 bg-card/80 border border-line text-ink px-5 py-3 rounded-full text-xs uppercase tracking-[0.15em] hover:border-accent/50 hover:bg-card transition-colors"
                 >
                   {copied ? (
                     <>
@@ -70,7 +70,7 @@ export function Contact() {
 
             {/* Direct Channels */}
             <div className="md:col-span-5 flex flex-col justify-between gap-6">
-              <div className="space-y-3 bg-white/60 backdrop-blur-sm border border-line rounded-2xl p-6">
+              <div className="space-y-3 bg-card/65 backdrop-blur-sm border border-line rounded-2xl p-6">
                 <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">
                   Canales directos
                 </p>

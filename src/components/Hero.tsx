@@ -87,7 +87,7 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 transition-opacity duration-500"
         style={{
-          background: `radial-gradient(620px circle at ${pointer.x}% ${pointer.y}%, rgba(207, 224, 240, 0.55), transparent 65%)`,
+          background: `radial-gradient(620px circle at ${pointer.x}% ${pointer.y}%, var(--spotlight-rgba), transparent 65%)`,
         }}
       />
       <div
@@ -107,7 +107,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-              className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-ink-muted bg-white/80 backdrop-blur-sm border border-line px-4 py-2 rounded-full mb-7"
+              className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-ink-muted bg-card/80 backdrop-blur-sm border border-line px-4 py-2 rounded-full mb-7"
             >
               <span className="inline-flex items-center gap-2 text-accent font-medium">
                 <span className="relative flex h-2 w-2">
@@ -164,7 +164,7 @@ export function Hero() {
             >
               <a
                 href="#contacto"
-                className="inline-flex items-center gap-2.5 bg-accent text-white px-6 py-3.5 rounded-full text-xs uppercase tracking-[0.15em] hover:bg-accent-hover hover:-translate-y-0.5 transition-all duration-300 shadow-md shadow-accent/20"
+                className="inline-flex items-center gap-2.5 bg-accent text-accent-fg px-6 py-3.5 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-accent-hover hover:-translate-y-0.5 transition-all duration-300 shadow-md shadow-accent/20"
               >
                 <Mail className="w-3.5 h-3.5" />
                 Contactar
@@ -172,7 +172,7 @@ export function Hero() {
               <a
                 href={personal.cvUrl}
                 download="CV_Brayan_Martinez_Ojeda.pdf"
-                className="inline-flex items-center gap-2.5 bg-white/85 backdrop-blur-sm border border-line text-ink px-6 py-3.5 rounded-full text-xs uppercase tracking-[0.15em] hover:border-accent/60 hover:bg-pastel-soft hover:-translate-y-0.5 transition-all duration-300"
+                className="inline-flex items-center gap-2.5 bg-card/85 backdrop-blur-sm border border-line text-ink px-6 py-3.5 rounded-full text-xs uppercase tracking-[0.15em] hover:border-accent/60 hover:bg-pastel-soft hover:-translate-y-0.5 transition-all duration-300"
               >
                 <Download className="w-3.5 h-3.5 text-accent" />
                 Descargar CV
@@ -194,7 +194,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-5"
           >
-            <div className="relative bg-white/75 backdrop-blur-md border border-line rounded-3xl p-6 sm:p-7 shadow-[0_20px_50px_-24px_rgba(79,116,155,0.28)]">
+            <div className="relative bg-card/80 backdrop-blur-md border border-line rounded-3xl p-6 sm:p-7 shadow-[0_20px_50px_-24px_rgba(79,116,155,0.28)] dark:shadow-[0_20px_50px_-24px_rgba(0,0,0,0.55)]">
               {/* Top Card Header */}
               <div className="flex items-center justify-between gap-3 pb-5 border-b border-line/80">
                 <div className="flex items-center gap-3">
@@ -236,7 +236,7 @@ export function Hero() {
                           <motion.span
                             layoutId="heroFocusPill"
                             transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-                            className="absolute inset-0 bg-white rounded-xl shadow-sm border border-line/70"
+                            className="absolute inset-0 bg-card rounded-xl shadow-sm border border-line/80"
                           />
                         )}
                         <Icon className={`relative z-10 w-3.5 h-3.5 ${isSelected ? 'text-accent' : ''}`} />
@@ -300,7 +300,7 @@ export function Hero() {
           {metrics.map((metric) => (
             <div
               key={metric.value}
-              className="bg-white/70 backdrop-blur-sm border border-line/85 rounded-2xl p-5 sm:p-6 space-y-1.5 hover:border-accent/45 hover:bg-white/90 transition-all duration-300"
+              className="bg-card/75 backdrop-blur-sm border border-line/85 rounded-2xl p-5 sm:p-6 space-y-1.5 hover:border-accent/45 hover:bg-card transition-all duration-300"
             >
               <p className="font-serif text-3xl text-ink tracking-tight font-normal">
                 {metric.value}

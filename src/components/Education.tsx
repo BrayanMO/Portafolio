@@ -21,7 +21,7 @@ export function Education() {
           <div className="md:col-span-8 space-y-4">
             {cvData.education.map((edu, index) => (
               <Reveal key={edu.title} delay={index * 0.08}>
-                <div className="bg-white/75 border border-line rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+                <div className="bg-card/75 border border-line rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
                   <div className="space-y-1.5">
                     <h3 className="font-serif text-2xl text-ink font-normal">
                       {edu.title}

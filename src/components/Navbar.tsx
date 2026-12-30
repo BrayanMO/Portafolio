@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { cvData } from '../data/cvData';
+import { ThemeToggle } from './ThemeToggle';
 
 const navLinks = [
   { id: 'perfil', label: 'Perfil', href: '#perfil' },
@@ -56,7 +57,7 @@ export function Navbar() {
           href="#"
           className="inline-flex items-center gap-2.5 group"
         >
-          <span className="w-8 h-8 rounded-full bg-pastel border border-line flex items-center justify-center font-serif text-sm text-accent group-hover:bg-accent group-hover:text-white group-hover:border-accent transition-all duration-300">
+          <span className="w-8 h-8 rounded-full bg-pastel border border-line flex items-center justify-center font-serif text-sm text-accent group-hover:bg-accent group-hover:text-accent-fg group-hover:border-accent transition-all duration-300">
             {cvData.personal.initials}
           </span>
           <span className="font-serif text-xl tracking-tight text-ink group-hover:text-accent transition-colors">
@@ -82,25 +83,31 @@ export function Navbar() {
               </a>
             );
           })}
-          <a
-            href={cvData.personal.cvUrl}
-            download="CV_Brayan_Martinez_Ojeda.pdf"
-            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.14em] px-4 py-2 bg-white/85 border border-line rounded-full text-ink hover:bg-accent hover:text-white hover:border-accent transition-all duration-300"
-          >
-            CV
-            <ArrowUpRight className="w-3.5 h-3.5" />
-          </a>
+          <div className="flex items-center gap-2.5 pl-1">
+            <ThemeToggle />
+            <a
+              href={cvData.personal.cvUrl}
+              download="CV_Brayan_Martinez_Ojeda.pdf"
+              className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.14em] px-4 py-2 bg-card/85 border border-line rounded-full text-ink hover:bg-accent hover:text-accent-fg hover:border-accent transition-all duration-300"
+            >
+              CV
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
         </nav>
 
-        {/* Mobile Toggle */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          className="md:hidden p-2 -mr-2 text-ink"
-          aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
-        >
-          {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-        </button>
+        {/* Mobile Controls */}
+        <div className="md:hidden flex items-center gap-2">
+          <ThemeToggle />
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            className="p-2 -mr-2 text-ink"
+            aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
+          >
+            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Drawer */}
@@ -125,7 +132,7 @@ export function Navbar() {
               href={cvData.personal.cvUrl}
               download="CV_Brayan_Martinez_Ojeda.pdf"
               onClick={() => setMobileOpen(false)}
-              className="inline-flex items-center justify-center gap-2 text-xs uppercase tracking-[0.14em] px-4 py-3 mt-2 rounded-full bg-accent text-white hover:bg-accent-hover transition-colors"
+              className="inline-flex items-center justify-center gap-2 text-xs uppercase tracking-[0.14em] px-4 py-3 mt-2 rounded-full bg-accent text-accent-fg hover:bg-accent-hover transition-colors"
             >
               Descargar CV (PDF)
               <ArrowUpRight className="w-3.5 h-3.5" />

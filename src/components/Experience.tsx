@@ -43,7 +43,7 @@ export function Experience() {
                     type="button"
                     onClick={() => setActiveFilter(filter.id)}
                     className={`relative px-4 py-1.5 rounded-full font-mono text-[11px] uppercase tracking-[0.12em] transition-colors ${
-                      isSelected ? 'text-white' : 'text-ink-muted hover:text-ink'
+                      isSelected ? 'text-accent-fg font-medium' : 'text-ink-muted hover:text-ink'
                     }`}
                   >
                     {isSelected && (
@@ -84,7 +84,7 @@ export function Experience() {
                   }`}
                 />
 
-                <div className="bg-white/75 backdrop-blur-sm border border-line rounded-2xl p-6 sm:p-8 hover:border-accent/45 hover:bg-white hover:shadow-[0_12px_36px_-18px_rgba(79,116,155,0.22)] transition-all duration-300 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                <div className="bg-card/75 backdrop-blur-sm border border-line rounded-2xl p-6 sm:p-8 hover:border-accent/45 hover:bg-card hover:shadow-[0_12px_36px_-18px_rgba(79,116,155,0.22)] dark:hover:shadow-[0_12px_36px_-18px_rgba(0,0,0,0.45)] transition-all duration-300 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
                   {/* Left Meta Column */}
                   <div className="md:col-span-4 space-y-2">
                     <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-accent bg-pastel-soft border border-line/80 px-3 py-1 rounded-full">

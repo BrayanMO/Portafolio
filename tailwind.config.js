@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -9,24 +10,25 @@ export default {
         mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       colors: {
-        canvas: '#F5F8FB',
-        surface: '#EBF1F6',
+        canvas: 'rgb(var(--color-canvas) / <alpha-value>)',
+        surface: 'rgb(var(--color-surface) / <alpha-value>)',
+        card: 'rgb(var(--color-card) / <alpha-value>)',
         pastel: {
-          DEFAULT: '#E2ECF5',
-          soft: '#EEF4FA',
-          strong: '#CFE0F0',
-          slate: '#E6ECEF',
+          DEFAULT: 'rgb(var(--color-pastel) / <alpha-value>)',
+          soft: 'rgb(var(--color-pastel-soft) / <alpha-value>)',
+          strong: 'rgb(var(--color-pastel-strong) / <alpha-value>)',
+          slate: 'rgb(var(--color-pastel-slate) / <alpha-value>)',
         },
         ink: {
-          DEFAULT: '#1E293B',
-          secondary: '#475569',
-          muted: '#74859A',
+          DEFAULT: 'rgb(var(--color-ink) / <alpha-value>)',
+          secondary: 'rgb(var(--color-ink-secondary) / <alpha-value>)',
+          muted: 'rgb(var(--color-ink-muted) / <alpha-value>)',
         },
-        line: '#D6E1EC',
+        line: 'rgb(var(--color-line) / <alpha-value>)',
         accent: {
-          DEFAULT: '#4F749B',
-          hover: '#3E5E80',
-          soft: '#DCE8F5',
+          DEFAULT: 'rgb(var(--color-accent) / <alpha-value>)',
+          hover: 'rgb(var(--color-accent-hover) / <alpha-value>)',
+          fg: 'rgb(var(--color-accent-fg) / <alpha-value>)',
         },
       },
       letterSpacing: {

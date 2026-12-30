@@ -19,7 +19,7 @@ export function TechMarquee() {
   return (
     <div
       aria-label="Tecnologías principales"
-      className="relative overflow-hidden border-y border-line bg-white/55 backdrop-blur-sm py-4 select-none"
+      className="relative overflow-hidden border-y border-line bg-card/55 backdrop-blur-sm py-4 select-none"
     >
       {/* Edge fade masks */}
       <div

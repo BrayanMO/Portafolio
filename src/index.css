@@ -3,10 +3,46 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --color-canvas: 245 248 251;       /* #F5F8FB */
+    --color-surface: 235 241 246;      /* #EBF1F6 */
+    --color-card: 255 255 255;         /* #FFFFFF */
+    --color-pastel: 226 236 245;       /* #E2ECF5 */
+    --color-pastel-soft: 238 244 250;  /* #EEF4FA */
+    --color-pastel-strong: 207 224 240;/* #CFE0F0 */
+    --color-pastel-slate: 230 236 239; /* #E6ECEF */
+    --color-ink: 30 41 59;             /* #1E293B */
+    --color-ink-secondary: 71 85 105;  /* #475569 */
+    --color-ink-muted: 116 133 154;    /* #74859A */
+    --color-line: 214 225 236;         /* #D6E1EC */
+    --color-accent: 79 116 155;        /* #4F749B */
+    --color-accent-hover: 62 94 128;   /* #3E5E80 */
+    --color-accent-fg: 255 255 255;    /* #FFFFFF */
+    --spotlight-rgba: rgba(207, 224, 240, 0.55);
+  }
+
+  .dark {
+    --color-canvas: 15 23 36;          /* #0F1724 */
+    --color-surface: 20 30 46;         /* #141E2E */
+    --color-card: 25 38 58;            /* #19263A */
+    --color-pastel: 22 35 53;          /* #162335 */
+    --color-pastel-soft: 29 44 66;     /* #1D2C42 */
+    --color-pastel-strong: 48 73 107;  /* #30496B */
+    --color-pastel-slate: 30 41 59;    /* #1E293B */
+    --color-ink: 241 245 249;          /* #F1F5F9 */
+    --color-ink-secondary: 186 200 218;/* #BAC8DA */
+    --color-ink-muted: 134 152 175;    /* #8698AF */
+    --color-line: 40 57 82;            /* #283952 */
+    --color-accent: 147 186 226;       /* #93BAE2 */
+    --color-accent-hover: 173 204 236; /* #ADCCEC */
+    --color-accent-fg: 15 23 36;       /* #0F1724 */
+    --spotlight-rgba: rgba(147, 186, 226, 0.14);
+  }
+
   html {
     font-family: 'Manrope', system-ui, -apple-system, sans-serif;
-    background-color: #F5F8FB;
-    color: #1E293B;
+    background-color: rgb(var(--color-canvas));
+    color: rgb(var(--color-ink));
     scroll-padding-top: 5.5rem;
   }
 
@@ -19,6 +55,10 @@
 .bg-pastel-grid {
   background-image: radial-gradient(rgba(79, 116, 155, 0.14) 1px, transparent 1px);
   background-size: 28px 28px;
+}
+
+.dark .bg-pastel-grid {
+  background-image: radial-gradient(rgba(147, 186, 226, 0.12) 1px, transparent 1px);
 }
 
 /* Subtle editorial underline hover */
